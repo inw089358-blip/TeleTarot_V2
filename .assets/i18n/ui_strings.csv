@@ -1,0 +1,486 @@
+﻿key,en_US,zh_CN
+ui.game_scene.no_stats,No Stats,无属性
+ui.shop.attr_range,Range,范围
+ui.hub.vendor.broker,BROKER - Contracts,经纪人 - 契约
+ui.game_scene.level_reward_title_fmt,Level %d Reward Choice,等级 %d 奖励选择
+<!MissingKey:4:HP Regen %s>,HP Regen %s,生命再生 %s
+<!MissingKey:5:Max HP: %d>,Max HP: %d,最大生命值：%d
+Refresh (20G),Refresh (20G),刷新（20G）
+<!MissingKey:7:No elite wave announced>,No elite wave announced,暂无精英预告
+CANCEL,CANCEL,取消
+Leave Supply Hub,Leave Supply Hub,离开补给站
+msg.hub.leave_confirm,Leave Supply Hub? You cannot return to this hub.,离开补给站？离开后无法返回。
+ui.common.rarity.rare,Rare,稀有
+msg.hub.left_seer,Left Seer,离开先知范围
+ui.shop.attr_dodge,Dodge,闪避
+Show on Main Menu,Show on Main Menu,显示在主菜单
+ui.common.rarity.legendary,Legendary,传说
+ui.save_slot.slot_filled,Slot %d  %s,槽位 %d  %s
+<!MissingKey:17:Protanopia>,Protanopia,红色盲
+<!MissingKey:18:Damage +7%>,Damage +7%,伤害 +7%
+APPLY,APPLY,应用
+<!MissingKey:20:Damage +9%>,Damage +9%,伤害 +9%
+<!MissingKey:21:Damage +11%>,Damage +11%,伤害 +11%
+INPUT,INPUT,输入
+ui.settings.option.30,30,30
+<!MissingKey:24:Lifesteal +1%>,Lifesteal +1%,吸血 +1%
+<!MissingKey:25:Lifesteal +1% / HP Regen +1>,Lifesteal +1% / HP Regen +1,吸血 +1% / 生命回复 +1
+<!MissingKey:26:Lifesteal +2% / HP Regen +1>,Lifesteal +2% / HP Regen +1,吸血 +2% / 生命回复 +1
+<!MissingKey:27:Damage +3%>,Damage +3%,伤害 +3%
+<!MissingKey:28:Lifesteal +2% / HP Regen +2>,Lifesteal +2% / HP Regen +2,吸血 +2% / 生命回复 +2
+ui.hub.gold_gain_fmt,Gold Gain: x%.2f (%s),金币收益：x%.2f（%s）
+<!MissingKey:30:Damage +5%>,Damage +5%,伤害 +5%
+<!MissingKey:31:Lifesteal +3% / HP Regen +2>,Lifesteal +3% / HP Regen +2,吸血 +3% / 生命回复 +2
+msg.shop.purchase_success,Purchase success,购买成功
+ui.shop.attr_armor,Armor,护甲
+ui.hud.gold_fmt,Gold %d,金币 %d
+msg.hub.move_closer_distance_fmt,Move closer to a vendor and press E (%.0f),靠近商人并按 E（%.0f）
+ui.game_scene.stat_wave,Wave,波次
+ui.game_scene.intro_ready,READY,准备
+msg.shop.not_enough_gold_refresh,Not enough gold for refresh.,金币不足，无法刷新。
+ui.shop.weapon_detail.range,Range,范围
+msg.main.pointer_prefix,>>,>>
+<!MissingKey:41:No Reward>,No Reward,无奖励
+ui.main.start_button,Start Game,开始游戏
+ui.pause.resume,Resume,继续战斗
+Close,Close,关闭
+ui.game_scene.level_reward_refresh_fmt,Refresh (%dG),刷新 (%dG)
+<!MissingKey:46:Relentless combat density.>,Relentless combat density.,持续不断的高密度战斗。
+msg.main.start_new_run,Start new run,开始新游戏
+Wave 1 Shop,Wave 1 Shop,第 1 关商店
+Cancel,Cancel,取消
+msg.hub.near_traveler,Near Traveler,靠近旅者
+ui.shop.combine,Combine,合成
+ui.settings.option.mid,Mid,中
+<!MissingKey:53:Dodge: %.1f%%>,Dodge: %.1f%%,闪避：%.1f%%
+Select Starter Weapon,Select Starter Weapon,选择初始武器
+BOSS,BOSS,首领
+<!MissingKey:56:Damage %s>,Damage %s,伤害 %s
+ui.settings.option.medium,Medium,中
+<!MissingKey:58:Attack Speed %s>,Attack Speed %s,攻击速度 %s
+ui.difficulty_select.title,Run Preparation,出战准备
+ui.main.continue_button,Continue,继续游戏
+Graphics,Graphics,图形
+ui.character.the_sun,The Sun,太阳
+ui.difficulty_select.mod_enemy_damage,Enemy Damage,敌人伤害
+ui.shop.attr_damage,Damage,伤害
+ui.hud.exp_fmt,EXP %d/%d  Lv.%d,经验 %d/%d  等级.%d
+ui.difficulty_select.danger_panel,Danger Level,危险等级
+ui.pause.save,Save,保存进度
+msg.shop.weapon_slot_empty,Empty weapon slot,空武器槽
+ui.save_slot.hint_save,Select a slot to overwrite,选择要覆盖的槽位
+ui.character.the_fool,The Fool,愚者
+Accessibility,Accessibility,无障碍
+ui.shop.owned_item_count_fmt,x%d,x%d
+Easy - low pressure,Easy - low pressure,简单 - 低压力
+msg.shop.offer_not_found,Offer not found,找不到商品
+<!MissingKey:75:More bodies>,More bodies,敌人更多，攻击更凶。
+ui.elite_chest.recycle_fmt,Recycle +%dG,回收 +%dG
+ui.pause.weapons,WEAPONS,武器
+ui.game_scene.stat_kills,Kills,击杀
+Language,Language,语言
+ui.difficulty.easy,Easy,简单
+msg.shop.purchase_failed,Purchase failed,购买失败
+msg.shop.recycle_success_fmt,Recycled for %dG,回收获得 %d 金币
+ui.shop.attr_xp_gain,XP Gain,经验获取
+msg.hub.refresh_limit,Refresh limit reached,刷新次数已达上限
+ui.elite_chest.claim,Claim,领取
+ui.shop.weapon_slot_empty,%d: Empty,%d: 空
+ui.shop.owned_items_empty,None,暂无道具
+Controls,Controls,控制
+ui.hub.vendor.traveler,TRAVELER - Shop,裂隙旅者 - 商店
+ui.hub.refresh_fmt,Refresh Shop (%d/%d) - %dG,刷新商店（%d/%d）- %dG
+ui.shop.weapon_tag_tier_detail_fmt,%d pcs: %s,%d件：%s
+<!MissingKey:92:Ranged Heavy>,Ranged Heavy,重型远程
+ui.shop.elite_hint_fmt,An elite enemy will appear on wave %d,精英怪将在第 %d 关出现
+<!MissingKey:94:ON>,ON,开
+msg.hub.refresh_only_traveler,Traveler refresh is only available in Traveler shop,仅旅者商店支持刷新
+ui.hud.buff_crit,Crit +12%,暴击 +12%
+Enable,Enable,启用
+<!MissingKey:98:Move Speed +4>,Move Speed +4,移速 +4
+<!MissingKey:99:Move Speed +6>,Move Speed +6,移速 +6
+<!MissingKey:100:Move Speed +8 / Luck +2>,Move Speed +8 / Luck +2,移速 +8 / 幸运 +2
+ui.pause.main_menu,Main Menu,返回主菜单
+<!MissingKey:102:Move Speed +10 / Luck +3>,Move Speed +10 / Luck +3,移速 +10 / 幸运 +3
+Dash: Ready,Dash: Ready,冲刺：可用
+msg.hub.press_e_traveler,Press E to trade with Rift Traveler,按 E 与裂隙旅者交易
+<!MissingKey:105:Move Speed +12 / Luck +4>,Move Speed +12 / Luck +4,移速 +12 / 幸运 +4
+ui.stat.attack,Attack,攻击
+Character: the_fool,Character: the_fool,角色：the_fool
+<!MissingKey:108:No matching weapon>,No matching weapon,没有同阶武器
+ui.stat.xp,XP,经验
+ui.pause.items,ITEMS,道具
+<!MissingKey:111:Crit Mult: %.2f>,Crit Mult: %.2f,暴伤：%.2f
+<!MissingKey:112:Range %s>,Range %s,范围 %s
+Shop ready.,Shop ready.,商店已就绪。
+ui.shop.attr_ranged_damage,Ranged Damage,远程伤害
+<!MissingKey:115:Melee Damage %s>,Melee Damage %s,近战伤害 %s
+存档,Save Slots,存档
+ui.main.settings_button,Settings,设置
+ui.settings.option.unlimited,Unlimited,无限制
+<!MissingKey:119:Lock: %s>,Lock: %s,锁定：%s
+Supply Hub ready,Supply Hub ready,补给站已就绪
+msg.hub.left_broker,Left Broker,离开经纪人范围
+ui.save_slot.hint_load,Select a slot to continue,选择要继续的槽位
+ui.shop.weapon_tag_panel_title,Tags,标签
+ui.shop.attr_lifesteal,Lifesteal,生命窃取
+ui.hud.debuff_burn,Burn 4s,灼烧 4秒
+ui.shop.next_stage,Start Next Stage,开始下一关
+<!MissingKey:127:Luck: %.1f>,Luck: %.1f,幸运：%.1f
+Back,Back,返回
+msg.main.open_settings,Open settings,打开设置
+ui.elite_chest.recycle,Recycle,回收
+愚者,The Fool,愚者
+ui.stat.lifesteal,Lifesteal,生命窃取
+msg.settings.defaults_restored,Defaults restored (not yet applied),已恢复默认值，尚未应用
+高机动，容错较低,High mobility,高机动，容错较低
+msg.shop.recycle_success,Weapon recycled,武器已回收
+ui.game_scene.stat_level,Level,等级
+ui.shop.attr_primary,PRIMARY,主要
+msg.shop.weapon_selected,Weapon selected,已选择武器
+ui.hub.vendor_short.witch,Witch,女巫
+ui.game_scene.stat_gold,Gold,金币
+Music Volume,Music Volume,音乐音量
+ui.hub.world_hint_seer,[E] Seer,[E] 先知
+msg.shop.offer_sold,Offer already sold,商品已售出
+ui.game_scene.retry_stage,Retry Stage,再战本关
+ui.pause.no_items,No Items,暂无道具
+ui.stat.stamina_regen,Stamina Regen,体力恢复
+第1关 虚幻前庭,Stage 1: Illusory Vestibule,第1关 虚幻前庭
+ui.shop.attr_harvest,Harvest,收获
+msg.shop.choose_weapon_slot,Choose a weapon slot first.,请先选择武器槽位。
+Restore current page settings to defaults?,Restore current page settings to defaults?,将当前页面设置恢复默认？
+msg.shop.combine_success,Weapon combined,武器合成成功
+ui.weapon_select.interval_fmt,Attack Interval: %s,攻击间隔：%s
+ui.weapon_select.damage_fmt,Damage: %s,伤害：%s
+<!MissingKey:154:Melee Arc>,Melee Arc,近战弧击
+<!MissingKey:155:[b]Stats[/b]>,[b]Stats[/b],[b]属性[/b]
+ui.shop.attr_status_title,ATTRIBUTE STATUS,属性状态
+ui.save_slot.slot_1,Slot 1,槽位 1
+ui.save_slot.slot_2,Slot 2,槽位 2
+ui.save_slot.slot_3,Slot 3,槽位 3
+<!MissingKey:160:Attack Range: %.0f>,Attack Range: %.0f,范围（攻击范围）：%.0f
+ui.game_over.defeat_subtitle,"Signal interrupted, reconnect and try again.",信号中断，重新连接后再试。
+ui.settings.option.off,Off,关闭
+ui.hub.vendor_short.traveler,Traveler,旅者
+ui.weapon_select.character_fmt,Character: %s,角色：%s
+Confirm Weapon,Confirm Weapon,确认武器
+Enable Right Click Skill,Enable Right Click Skill,启用右键技能
+SYSTEM SETTINGS,SYSTEM SETTINGS,系统设置
+msg.hub.press_e_broker,Press E to negotiate Broker,按 E 与经纪人议价
+ui.shop.attr_crit,Crit Chance,暴击率
+继续,Continue,继续
+UI Scale,UI Scale,界面缩放
+Select Difficulty,Select Difficulty,选择难度
+奖励选择,Reward Choice,奖励选择
+ui.shop.buy_fmt,Buy - %dG,购买 - %dG
+ui.elite_chest.title_fmt,Elite Chest %d,精英宝箱  %d
+ui.common.rarity.common,Common,普通
+ui.difficulty_select.mod_enemy_hp,Enemy HP,敌人生命
+Master Volume,Master Volume,主音量
+Hard - challenge,Hard - challenge,困难 - 挑战
+msg.common.loading_short,msg.common.loading_short,加载中...
+<!MissingKey:181:Attack Speed +5%>,Attack Speed +5%,攻速 +5%
+<!MissingKey:182:Attack Speed +3%>,Attack Speed +3%,攻速 +3%
+<!MissingKey:183:Crit Chance %s>,Crit Chance %s,暴击率 %s
+<!MissingKey:184:Attack Speed +9%>,Attack Speed +9%,攻速 +9%
+<!MissingKey:185:Gold Gain %s>,Gold Gain %s,金币获取 %s
+<!MissingKey:186:Attack Speed +7%>,Attack Speed +7%,攻速 +7%
+<!MissingKey:187:Attack Speed +11%>,Attack Speed +11%,攻速 +11%
+<!MissingKey:188:Lob AOE>,Lob AOE,抛物范围
+ui.shop.attr_stamina,Stamina,体力
+SEER,SEER,先知
+Gold Gain: x1.00 (+0%),Gold Gain: x1.00 (+0%),金币收益：x1.00（+0%）
+ui.game_scene.stat_stage,Stage,关卡
+ui.character_select.profile_title,Combat Profile,战斗档案
+SYSTEM,SYSTEM,系统
+ui.game_scene.death_subtitle,"Signal interrupted, battle report generated.",信号中断，战斗报告已生成。
+Lock: OFF,Lock: OFF,锁定：关
+ui.hub.vendor.witch,WITCH - Recover & Upgrade,女巫 - 恢复与强化
+Enable VSync,Enable VSync,启用垂直同步
+ui.shop.offer_unlock,Unlock,解锁
+ui.shop.attr_pickup_range,Pickup Range,拾取范围
+ui.settings.option.fullscreen,Fullscreen,全屏
+ui.save_slot.title_load,Load Slot,读取存档
+ui.game_over.defeat_title,Defeat,失败
+FPS Cap,FPS Cap,帧率上限
+<!MissingKey:205:Max HP %s>,Max HP %s,最大生命值 %s
+<!MissingKey:206:The standard run pressure.>,The standard run pressure.,标准战斗压力。
+ui.shop.gold_fmt,Gold: %d,金币：%d
+ui.difficulty_select.character_panel,Character,角色
+<!MissingKey:209:Bonus Move Speed: %+.0f>,Bonus Move Speed: %+.0f,额外移速：%+.0f
+ui.stat.stamina,Stamina,体力
+ui.shop.no_image,No Image,无图片
+ui.character_select.passive_title,Passive,被动
+ui.difficulty_select.character_ready,Selected Hero ready for deployment.,已选择角色，准备部署。
+<!MissingKey:214:Jump to stage_015 (Final boss test)>,Jump to stage_015 (Final boss test),跳转到 stage_015（最终 Boss 测试）
+You have unsaved changes. Leave without applying?,You have unsaved changes. Leave without applying?,存在未应用的更改。确定离开？
+<!MissingKey:216:Luck %s>,Luck %s,幸运 %s
+[E] Interact,[E] Interact,[E] 交互
+ui.save_slot.slot_empty,Slot %d  <Empty>,槽位 %d  <空>
+<!MissingKey:219:Bonus Atk Speed: %+.1f%%>,Bonus Atk Speed: %+.1f%%,额外攻速：%+.1f%%
+VENDOR,VENDOR,商人
+msg.shop.offer_locked,Offer locked,已锁定该商品
+ui.shop.weapon_slot_filled,"%d: %s
+%s","%d: %s
+%s"
+ui.shop.owned_items_title,Items,道具
+ui.weapon_select.mode_fmt,Mode: %s,模式：%s
+<!MissingKey:225:Armor: %.1f>,Armor: %.1f,护甲：%.1f
+ui.settings.option.120,120,120
+请选择槽位,Please select a slot,请选择槽位
+ui.stat.crit_damage,Crit Damage,暴击伤害
+⚙ 设置,⚙ Settings,⚙ 设置
+ui.main.boss_test_button,Boss Test (Stage 5),Boss 测试（第 5 关）
+<!MissingKey:231:Atk Speed: %.2f>,Atk Speed: %.2f,攻速：%.2f
+ui.shop.kind_weapon,Weapon,武器
+AUDIO,AUDIO,音频
+ui.difficulty_select.start,Start Run,开始战斗
+Character selected. Choose run challenge.,Character selected. Choose run challenge.,角色已选择。请选择挑战难度。
+<!MissingKey:236:OFF>,OFF,关
+msg.hub.near_witch,Near Witch,靠近女巫
+msg.shop.combine_no_match,No matching weapon to combine,没有可合成的同阶武器
+ui.shop.weapon_detail.crit,Crit,暴击
+ui.weapon_select.no_weapon,No starter weapon available.,没有可用的初始武器。
+msg.shop.recycle_failed,Recycle failed,回收失败
+ui.character_select.confirm,Confirm,确认选择
+ui.shop.weapon_detail.cooldown,Cooldown,冷却
+DISPLAY,DISPLAY,显示
+ui.shop.recycle,Recycle,回收
+<!MissingKey:246:Crit: %.1f%%>,Crit: %.1f%%,暴击：%.1f%%
+ui.shop.weapon_tag_preview_hint,Rules disabled; tier preview only,规则未启用，仅显示层级预览
+<!MissingKey:248:disabled>,disabled,已关闭
+msg.level_reward.not_enough_gold,Not enough gold,金币不足
+ui.stat.move,Move Speed,移动速度
+Resolution,Resolution,分辨率
+主界面,Main Menu,主界面
+ui.save_slot.title_save,Save Slot,保存进度
+Boss Test Entry,Boss Test Entry,Boss 测试入口
+ui.shop.attr_luck,Luck,幸运
+ui.weapon_select.range_fmt,Attack/Target Range: %s,攻击/索敌范围：%s
+Window Mode,Window Mode,窗口模式
+ui.pause.settings,Settings,设置
+High Contrast UI,High Contrast UI,高对比 UI
+ui.settings.option.borderless,Borderless,无边框
+ui.hub.world_hint_traveler,[E] Traveler,[E] 旅者
+ui.difficulty_select.danger_name_fmt,Danger %d,危险 %d
+msg.level_reward.refreshed,Rewards refreshed,奖励已刷新
+msg.slot.saved_to_fmt,Saved to %s,已保存到 %s
+CRT Intensity,CRT Intensity,CRT 强度
+<!MissingKey:266:Advanced Visual Options>,Advanced Visual Options,高级视觉选项
+<!MissingKey:267:Tritanopia>,Tritanopia,蓝色盲
+ui.settings.title,SYSTEM SETTINGS,系统设置
+<!MissingKey:269:Low>,Low,低
+<!MissingKey:270:Melee ATK+: %d>,Melee ATK+: %d,近战攻击：%d
+BROKER,BROKER,经纪人
+ui.shop.attr_attack_bonus,Attack Bonus,攻击加成
+msg.main.select_save_slot,Select save slot,选择存档槽
+ui.game_over.retry,Retry,再战
+DEFAULTS,DEFAULTS,默认值
+Refresh Shop (0/2) - 30G,Refresh Shop (0/2) - 30G,刷新商店（0/2）- 30G
+ui.game_scene.player_stats_title,PLAYER STATS,玩家属性
+msg.shop.replace_failed,Replace failed,替换失败
+ui.character.the_chariot,The Chariot,战车
+msg.main.loading_save,Loading save...,正在读取存档...
+msg.shop.invalid_weapon_data,Invalid weapon data,无效武器数据
+<!MissingKey:282:Harvest %s>,Harvest %s,收获 %s
+msg.common.ready,Ready,就绪
+ui.stage_select.stage_fmt,Stage %02d,第 %02d 关
+CONTROLS,CONTROLS,控制
+ui.stat.range,Range,范围
+ui.hub.vendor_short.broker,Broker,经纪人
+<!MissingKey:288:Lifesteal %s>,Lifesteal %s,生命窃取 %s
+msg.shop.weapon_slots_full_click_replace,Weapon slots full. Click a slot below to replace.,武器槽位已满。点击下方槽位进行替换。
+<!MissingKey:290:HP Regen: %.1f>,HP Regen: %.1f,生命再生：%.1f
+Font Size,Font Size,字体大小
+ui.common.cancel,Cancel,取消
+ui.shop.weapon_tag_capped,Capped,已封顶
+ui.stat.armor,Armor,护甲
+ui.hub.vendor_short.seer,Seer,先知
+Glitch Intensity,Glitch Intensity,故障强度
+槽位 3,Slot 3,槽位 3
+槽位 2,Slot 2,槽位 2
+槽位 1,Slot 1,槽位 1
+ui.shop.weapon_detail.no_stats,No weapon stats,暂无武器属性
+ui.hub.vendor.seer,SEER - Build Bias,先知 - 构筑偏置
+ui.shop.attr_max_hp,Max HP,最大生命值
+VSync,VSync,垂直同步
+ui.stat.hp,HP,生命
+<!MissingKey:305:Baseline combat pressure.>,Baseline combat pressure.,基础战斗压力。
+msg.hub.near_broker,Near Broker,靠近经纪人
+Leave,Leave,离开
+Start Next Wave,Start Next Wave,开始下一波
+RIFT TRAVELER,RIFT TRAVELER,裂隙旅者
+Continue Editing,Continue Editing,继续编辑
+选择关卡,Select Stage,选择关卡
+ui.shop.weapon_tag_active_tier_fmt,Active %d,已激活 %d
+locale.label.zh_CN,Chinese (Simplified),中文
+Gold: 0,Gold: 0,金币：0
+<!MissingKey:315:Armor %s>,Armor %s,护甲 %s
+msg.hub.traveler_refreshed,Traveler stock refreshed,旅者库存已刷新
+ui.settings.option.60,60,60
+SFX Volume,SFX Volume,音效音量
+Move to a vendor and press E to interact,Move to a vendor and press E to interact,移动到商人附近并按 E 交互
+msg.shop.combine_invalid_slot,Invalid weapon slot,无效武器槽位
+ui.shop.attr_secondary,SECONDARY,次要
+ui.shop.weapon_tag_next_tier_fmt,Next %d,下档 %d
+ui.hud.buff,Buff,增益
+ui.hud.debuff,Debuff,减益
+保存,Save,保存
+ui.shop.attr_attack_speed,Attack Speed,攻击速度
+<!MissingKey:327:Move Speed: %.0f>,Move Speed: %.0f,移速：%.0f
+ui.stat.xp_gain,XP Gain,经验获取
+ui.shop.weapon_tag_none,No tags,无标签
+ui.game_scene.intro_fight,FIGHT!,战斗！
+ui.main.quit_button,Quit,退出
+msg.shop.choose_slot_replace,Choose a slot to replace first.,请先选择要替换的槽位。
+ui.hud.hp_fmt,HP %d/%d,生命 %d/%d
+ui.stat.attack_speed,Attack Speed,攻击速度
+ui.shop.equipped_weapons_title_fmt,Weapons (%d/%d),武器 (%d/%d)
+BACK,BACK,返回
+<!MissingKey:337:Shop lock %s.>,Shop lock %s.,商店锁定：%s。
+ui.stat.luck,Luck,幸运
+<!MissingKey:339:enabled>,enabled,已启用
+<!MissingKey:340:Stamina Regen %s>,Stamina Regen %s,体力恢复 %s
+ui.difficulty_select.mod_enemy_count,Enemy Count,敌人数量
+ui.shop.weapon_tag_count_fmt,Count %d,当前 %d
+ui.stat.heal,Heal,治疗
+ui.main.notice_default,Flickering CRT screen with static noise,闪烁着雪花噪点的 CRT 屏幕
+<!MissingKey:345:Ranged ATK+: %d>,Ranged ATK+: %d,远程攻击：%d
+ui.game_scene.no_item,No Item,无道具
+ui.shop.refresh_fmt,Refresh (%dG),刷新 (%dG)
+ui.character_select.title,Choose Character,选择角色
+<!MissingKey:349:The swarm starts to close in.>,The swarm starts to close in.,敌群开始逼近。
+ui.game_over.victory_title,Victory,胜利
+确认选择,Confirm,确认
+ui.shop.attr_move_speed,Speed,速度
+ui.shop.recycle_fmt,Recycle +%dG,回收 +%dG
+locale.label.en_US,English,English
+ui.shop.weapon_tag_empty,No weapon tags,暂无武器标签
+ui.shop.attr_title,ATTRIBUTES,属性
+ui.game_scene.no_weapon,No Weapon,无武器
+msg.shop.combine_failed,Combine failed,合成失败
+msg.hub.browsing_fmt,Browsing %s,正在浏览 %s
+ui.stat.gold,Gold,金币
+ui.shop.attr_hp_regen,HP Regen,生命再生
+<!MissingKey:362:Small>,Small,小
+闪烁着雪花点的CRT屏幕,Flickering CRT screen with static noise,闪烁着雪花点的CRT屏幕
+ui.difficulty.normal,Normal,普通
+ui.weapon_select.projectile_speed_fmt,Projectile Speed: %s,弹速：%s
+msg.main.select_slot_to_continue,Select a slot to continue.,选择一个存档继续。
+ui.common.wave_fmt,WAVE %d,第 %d 波
+msg.shop.finish_replacement_first,Please finish weapon replacement first.,请先完成武器替换。
+继续游戏,Continue,继续游戏
+Stamina 100/100,Stamina 100/100,体力 100/100
+ui.shop.weapon_detail.damage,Damage,伤害
+msg.hub.left_witch,Left Witch,离开女巫范围
+ui.hud.wave,Wave,波次
+<!MissingKey:374:Global ATK: %.1f%%>,Global ATK: %.1f%%,全局攻击：%.1f%%
+GRAPHICS,GRAPHICS,图形
+msg.hub.move_closer_short,Move closer to a vendor and press E,靠近商人并按 E
+msg.hub.move_to_vendor,Move to a vendor and press E to interact,移动到商人附近并按 E 交互
+ui.stat.max_hp,Max HP,最大生命值
+msg.shop.weapon_replaced,Weapon replaced.,武器已替换。
+ui.hub.world_hint_broker,[E] Broker,[E] 经纪人
+ui.stat.level,Level,等级
+选择角色,Choose Character,选择角色
+ui.shop.offer_lock,Lock,锁定
+ui.hud.state,State,状态
+ui.shop.kind_item,Item,道具
+ui.hub.vendor.default,VENDOR,商人
+ui.settings.option.high,High,高
+msg.shop.weapon_slots_full,Weapon slots are full,武器槽位已满
+<!MissingKey:389:Ranged Homing>,Ranged Homing,追踪远程
+<!MissingKey:390:High-pressure routing.>,High-pressure routing.,高压路线。
+UI Volume,UI Volume,界面音量
+<!MissingKey:392:Ranged Damage %s>,Ranged Damage %s,远程伤害 %s
+msg.settings.applied,Settings applied,设置已应用
+msg.slot.empty,This slot is empty.,这个槽位为空。
+msg.shop.recycle_invalid_slot,Invalid weapon slot,无效武器槽位
+ui.hud.dash_empty,Dash: Empty,冲刺：空
+ui.difficulty_select.mod_enemy_speed,Enemy Speed,敌人速度
+<!MissingKey:398:Heal %s>,Heal %s,治疗 %s
+ui.shop.attr_gold_gain,Gold Gain,金币获取
+ui.common.back,Back,返回
+msg.settings.canceled,Changes canceled,已取消更改
+msg.hub.press_e_seer,Press E to consult Seer,按 E 咨询先知
+<!MissingKey:403:Move Speed %s>,Move Speed %s,移动速度 %s
+ui.game_over.victory_subtitle,"Dream cleared, signal route stabilized.",梦境已清除，信号路径稳定。
+ui.common.rarity.epic,Epic,史诗
+<!MissingKey:406:%s [%s]>,%s [%s],%s [%s]
+ui.difficulty_select.mod_fmt,%s %s,%s %s
+ui.stat.ranged,Ranged Damage,远程伤害
+ui.settings.option.windowed,Windowed,窗口
+ui.weapon_select.title,Select Starter Weapon,选择初始武器
+ui.stat.damage,Damage,伤害
+msg.shop.refreshed,Shop refreshed.,商店已刷新。
+ui.difficulty_select.weapon_panel,Starter Weapon,初始武器
+ui.difficulty_select.unknown_weapon,Unknown,未知武器
+ui.hud.signal_hot,Signal Hot,信号活跃
+<!MissingKey:416:Crit +5%>,Crit +5%,暴击 +5%
+<!MissingKey:417:Crit +4%>,Crit +4%,暴击 +4%
+ui.difficulty_select.mod_spawn_rate,Spawn Rate,刷新频率
+<!MissingKey:419:Crit +6%>,Crit +6%,暴击 +6%
+<!MissingKey:420:Crit +3%>,Crit +3%,暴击 +3%
+<!MissingKey:421:Crit +2%>,Crit +2%,暴击 +2%
+ui.common.level_fmt,Lv.%d,Lv.%d
+<!MissingKey:423:Crit Damage %s>,Crit Damage %s,暴击伤害 %s
+ui.weapon_select.projectile_radius_fmt,Projectile Radius: %s,弹体半径：%s
+msg.shop.offer_unlocked,Offer unlocked,已解锁该商品
+msg.hub.purchased_fmt,Purchased %s,已购买 %s
+msg.hub.left_traveler,Left Traveler,离开旅者范围
+WITCH,WITCH,女巫
+ui.stat.harvest,Harvest,收获
+<!MissingKey:430:Deuteranopia>,Deuteranopia,绿色盲
+ui.stat.dodge,Dodge,闪避
+ui.shop.weapon_detail.crit_mult,Crit Mult,暴伤
+msg.shop.not_enough_gold,Not enough gold,金币不足
+msg.hub.near_seer,Near Seer,靠近先知
+ui.shop.combine_ready,Combine ready,可合成
+<!MissingKey:436:Large>,Large,大
+ui.stat.crit,Crit Chance,暴击率
+ui.game_over.back_to_menu,Back to Menu,返回主菜单
+msg.hub.ready,Supply Hub ready,补给站已就绪
+msg.shop.not_enough_gold_need_fmt,Not enough gold: need %d more,金币不足，还需要 %d
+设置,Settings,系统设置
+ui.shop.sold_out,Sold Out,已售罄
+Gold 0,Gold 0,金币 0
+ui.common.rarity.uncommon,Uncommon,优秀
+<!MissingKey:445:Bounce Weapon>,Bounce Weapon,弹射武器
+msg.hub.browsing_action_fmt,Browsing %s. Purchase or close panel.,正在浏览 %s。可购买或关闭面板。
+ui.shop.attr_title,ATTRIBUTES,属性
+ui.game_scene.stat_survival,Survival,生存时间
+Normal - standard,Normal - standard,普通 - 标准
+msg.shop.combine_empty_slot,This weapon slot is empty,该武器槽为空
+ui.hud.stamina_fmt,Stamina %d/%d,体力 %d/%d
+ui.weapon_select.crit_mult_fmt,Crit Mult: %s,暴伤：%s
+退出,Quit,退出
+Gameplay,Gameplay,玩法
+ui.difficulty.hard,Hard,困难
+<!MissingKey:456:Armor +2>,Armor +2,护甲 +2
+msg.main.save_panel_unavailable,Save panel unavailable,存档面板不可用
+ui.reward.placeholder,Reward placeholder: integrate 3-choice cards later.,奖励占位界面：后续接入三选一卡牌。
+<!MissingKey:459:Lifesteal: %.1f%%>,Lifesteal: %.1f%%,吸血：%.1f%%
+msg.hub.press_e_witch,Press E to trade with Witch,按 E 与女巫交易
+<!MissingKey:461:Armor +1>,Armor +1,护甲 +1
+Audio,Audio,音频
+ui.shop.wave_fmt,Stage %s Shop,关卡 %s 商店
+<!MissingKey:464:Harvest: %.1f>,Harvest: %.1f,收获：%.1f
+<!MissingKey:465:Armor +4 / Dodge +2%>,Armor +4 / Dodge +2%,护甲 +4 / 闪避 +2%
+<!MissingKey:466:XP Gain %s>,XP Gain %s,经验获取 %s
+<!MissingKey:467:Armor +3 / Dodge +1%>,Armor +3 / Dodge +1%,护甲 +3 / 闪避 +1%
+<!MissingKey:468:Armor +2 / Dodge +1%>,Armor +2 / Dodge +1%,护甲 +2 / 闪避 +1%
+ui.shop.attr_melee_damage,Melee Damage,近战伤害
+ui.shop.weapon_tag_bonus_title_bb,[b]Weapon Tag Bonuses[/b],[b]武器标签加成[/b]
+msg.shop.recycle_empty_slot,This weapon slot is empty,该武器槽为空
+ui.stat.gold_gain,Gold Gain,金币获取
+ui.stat.hp_regen,HP Regen,生命再生
+ui.hub.vendor_short.default,Vendor,商人
+ui.hud.dash_ready,Dash: Ready,冲刺：可用
+ui.stat.melee,Melee Damage,近战伤害
+ui.hub.world_hint_witch,[E] Witch,[E] 女巫
+<!MissingKey:478:Dodge %s>,Dodge %s,闪避 %s
+Simple UI,Simple UI,简化界面
+开始游戏,Start Game,开始游戏
+msg.hub.vendor_exhausted,This vendor is exhausted for this hub,该商人本轮已售罄
+Colorblind Mode,Colorblind Mode,色盲模式

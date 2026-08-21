@@ -1,0 +1,269 @@
+﻿key,en_US,zh_CN
+<!MissingKey:0:Gold Gain +10%>,Gold Gain +10%,金币获取 +10%
+"<!MissingKey:1:HP Regen +1, Attack Speed -2%>","HP Regen +1, Attack Speed -2%","生命回复 +1, 攻击速度 -2%"
+<!MissingKey:2:Justice Guillotine>,Justice Guillotine,正义断头台
+<!MissingKey:3:Tarot Fragment>,Tarot Fragment,塔罗碎片
+<!MissingKey:4:Glutton Greed>,Glutton Greed,贪食之欲
+<!MissingKey:5:Lantern Apprentice>,Lantern Apprentice,学徒提灯
+<!MissingKey:6:Focus Chip (+60 Target Range)>,Focus Chip (+60 Target Range),聚焦芯片（射程 +60）
+<!MissingKey:7:Piggy Bank>,Piggy Bank,存钱罐
+"<!MissingKey:8:Global Damage +22, Attack Speed -6%>","Global Damage +22, Attack Speed -6%","全局伤害 +22, 攻击速度 -6%"
+<!MissingKey:9:Molotov>,Molotov,燃烧瓶
+<!MissingKey:10:Fool Pocket>,Fool Pocket,愚者口袋
+<!MissingKey:11:HP Regen +1.5>,HP Regen +1.5,生命回复 +1.5
+<!MissingKey:12:Mid-range homing weapon with quick repeated hits.>,Mid-range homing weapon with quick repeated hits.,中距离弹射武器，攻击频率较高。
+data.character.the_sun.passive.desc,After several kills,每击杀一定数量敌人触发治疗；满生命时转为短暂攻击速度加成。
+<!MissingKey:14:Impact Matrix>,Impact Matrix,冲击矩阵
+<!MissingKey:15:Alchemist Coin>,Alchemist Coin,炼金硬币
+<!MissingKey:16:Hermit Candle>,Hermit Candle,隐者蜡烛
+<!MissingKey:17:Max HP +2 and heal 2>,Max HP +2 and heal 2,最大生命 +2，治疗 2
+<!MissingKey:18:ATK and crit damage scale with rarity>,ATK and crit damage scale with rarity,攻击，crit damage scale 随稀有度提升
+"<!MissingKey:19:HP +4, Armor +3, Attack speed -6%>","HP +4, Armor +3, Attack speed -6%","生命 +4, 护甲 +3, 攻击速度 -6%"
+<!MissingKey:20:XP gain scales with rarity>,XP gain scales with rarity,XP 获得 随稀有度提升
+<!MissingKey:21:Move Speed +8%>,Move Speed +8%,移动速度 +8%
+<!MissingKey:22:Stable early melee sweep weapon.>,Stable early melee sweep weapon.,稳定的早期近战横扫武器。
+<!MissingKey:23:Road Sign>,Road Sign,路障
+<!MissingKey:24:Medium Recover>,Medium Recover,中恢复
+"<!MissingKey:25:Ranged Damage +2, Attack Speed -1%>","Ranged Damage +2, Attack Speed -1%","远程伤害 +2, 攻击速度 -1%"
+"<!MissingKey:26:harvest +9, Dodge -1%>","harvest +9, Dodge -1%","收获 +9, 闪避 -1%"
+<!MissingKey:27:Fortified Lining>,Fortified Lining,强化衬层
+<!MissingKey:28:Feather Light>,Feather Light,轻羽
+<!MissingKey:29:Emergency Medkit (next stage HP +35%)>,Emergency Medkit (next stage HP +35%),急救包（下关生命 +35%）
+"<!MissingKey:30:Luck +28, Armor -5>","Luck +28, Armor -5","幸运 +28, 护甲 -5"
+<!MissingKey:31:XP Gain +10%>,XP Gain +10%,经验获取 +10%
+"<!MissingKey:32:Crit Chance +8%, crit_multiplier_flat +0.1, Max HP -4>","Crit Chance +8%, crit_multiplier_flat +0.1, Max HP -4",暴击率 +8%，暴击伤害 +10%，最大生命 -4
+<!MissingKey:33:King of Pentacles>,King of Pentacles,星币国王
+<!MissingKey:34:Bandage Bloody>,Bandage Bloody,染血绷带
+<!MissingKey:35:Attack Speed +8%>,Attack Speed +8%,攻击速度 +8%
+<!MissingKey:36:High survivability and steady push>,High survivability and steady push,高生存，稳健推进
+data.character.the_fool.passive.desc,When taking damage,受到伤害时有概率完全闪避本次伤害；幸运越高，触发概率越高。
+"<!MissingKey:38:Pickup Range +92, Global Damage -5>","Pickup Range +92, Global Damage -5","拾取范围 +92, 全局伤害 -5"
+<!MissingKey:39:Glass Cannon>,Glass Cannon,玻璃大炮
+<!MissingKey:40:Star Source>,Star Source,星辰源核
+<!MissingKey:41:Lifesteal +2%>,Lifesteal +2%,吸血 +2%
+<!MissingKey:42:Harvest +10>,Harvest +10,收获 +10
+"<!MissingKey:43:Gold Gain +15%, attack_damage_flat +4, Armor -5>","Gold Gain +15%, attack_damage_flat +4, Armor -5",金币获取 +15%，攻击 +4，护甲 -5
+"<!MissingKey:44:harvest +23, Global Damage -6>","harvest +23, Global Damage -6","收获 +23, 全局伤害 -6"
+<!MissingKey:45:Phase Shift>,Phase Shift,相位偏移
+<!MissingKey:46:Broker Contract: Pressure>,Broker Contract: Pressure,经纪人契约：压制
+<!MissingKey:47:Heavy Wrench>,Heavy Wrench,重型扳手
+<!MissingKey:48:Attack +1>,Attack +1,攻击 +1
+"<!MissingKey:49:Global Damage +14, Max HP -10>","Global Damage +14, Max HP -10","全局伤害 +14, 最大生命 -10"
+<!MissingKey:50:Circular Saw>,Circular Saw,圆锯
+<!MissingKey:51:Seer: Bias Survival>,Seer: Bias Survival,先知：生存偏置
+<!MissingKey:52:Moon Veil>,Moon Veil,月之面纱
+<!MissingKey:53:Ranged Damage +2>,Ranged Damage +2,远程伤害 +2
+<!MissingKey:54:Full Recover>,Full Recover,完全恢复
+<!MissingKey:55:Bible Old>,Bible Old,旧圣经
+<!MissingKey:56:Queen of Wands>,Queen of Wands,权杖王后
+<!MissingKey:57:Mechanical Crossbow>,Mechanical Crossbow,机械弩
+<!MissingKey:58:Mobility Rig>,Mobility Rig,机动装具
+<!MissingKey:59:Damage +10%>,Damage +10%,伤害 +10%
+<!MissingKey:60:World Tree Sapling>,World Tree Sapling,世界树幼苗
+<!MissingKey:61:King of Swords>,King of Swords,宝剑国王
+<!MissingKey:62:Armor +2>,Armor +2,护甲 +2
+<!MissingKey:63:Nail Gun>,Nail Gun,射钉枪
+"<!MissingKey:64:Melee Damage +6, Attack Speed +6%, Armor -3>","Melee Damage +6, Attack Speed +6%, Armor -3","近战伤害 +6, 攻击速度 +6%, 护甲 -3"
+<!MissingKey:65:Coin Broken>,Coin Broken,破损硬币
+<!MissingKey:66:Magician Poker>,Magician Poker,魔术师扑克
+<!MissingKey:67:Merchant Scale>,Merchant Scale,商人天平
+"<!MissingKey:68:Luck +24, harvest +22, XP Gain +15%>","Luck +24, harvest +22, XP Gain +15%","幸运 +24, 收获 +22, 经验获取 +15%"
+<!MissingKey:69:Luck +8>,Luck +8,幸运 +8
+<!MissingKey:70:Slow heavy melee weapon with steady strike coverage.>,Slow heavy melee weapon with steady strike coverage.,缓慢重型近战武器，打击范围稳定。
+"<!MissingKey:71:Armor +4, Move Speed -12>","Armor +4, Move Speed -12","护甲 +4, 移动速度 -12"
+<!MissingKey:72:Homing ranged launcher for burst pressure.>,Homing ranged launcher for burst pressure.,追踪型远程发射器，提供爆发压力。
+<!MissingKey:73:Luck scales with rarity>,Luck scales with rarity,幸运 随稀有度提升
+<!MissingKey:74:Seer: Bias Output>,Seer: Bias Output,先知：输出偏置
+<!MissingKey:75:Range +35>,Range +35,范围 +35
+"<!MissingKey:76:harvest +19, Global Damage -4>","harvest +19, Global Damage -4","收获 +19, 全局伤害 -4"
+"<!MissingKey:77:Global Damage +8, Max HP -4>","Global Damage +8, Max HP -4","全局伤害 +8, 最大生命 -4"
+<!MissingKey:78:Priestess Mercy>,Priestess Mercy,女祭司慈悲
+<!MissingKey:79:Glass Pressure>,Glass Pressure,玻璃压迫
+<!MissingKey:80:Watch Magnetic>,Watch Magnetic,磁力怀表
+<!MissingKey:81:Queen of Cups>,Queen of Cups,圣杯王后
+<!MissingKey:82:Max HP +3>,Max HP +3,最大生命 +3
+<!MissingKey:83:Armor scales with rarity>,Armor scales with rarity,护甲 随稀有度提升
+<!MissingKey:84:Emperor Throne>,Emperor Throne,皇帝王座
+<!MissingKey:85:Knight of Pentacles>,Knight of Pentacles,星币骑士
+"<!MissingKey:86:Lifesteal +2%, Armor -1>","Lifesteal +2%, Armor -1","吸血 +2%, 护甲 -1"
+<!MissingKey:87:Stable homing ranged weapon with good tempo.>,Stable homing ranged weapon with good tempo.,节奏稳定的追踪远程武器。
+<!MissingKey:88:Trade Contract>,Trade Contract,贸易契约
+<!MissingKey:89:Lifesteal +3%>,Lifesteal +3%,吸血 +3%
+<!MissingKey:90:Field Medicine>,Field Medicine,战地医疗
+"<!MissingKey:91:Melee Damage +2, Attack Speed -1%>","Melee Damage +2, Attack Speed -1%","近战伤害 +2, 攻击速度 -1%"
+<!MissingKey:92:Crit Chance +6%>,Crit Chance +6%,暴击率 +6%
+<!MissingKey:93:King of Wands>,King of Wands,权杖国王
+data.character.the_sun.passive.name,Corona Afterglow,日冕余辉
+"<!MissingKey:95:Pickup Range +32, Luck -2>","Pickup Range +32, Luck -2","拾取范围 +32, 幸运 -2"
+<!MissingKey:96:Max HP +4>,Max HP +4,最大生命 +4
+"<!MissingKey:97:HP Regen +5, Move Speed -26>","HP Regen +5, Move Speed -26","生命回复 +5, 移动速度 -26"
+"<!MissingKey:98:Global Damage +26, Attack Speed +18%, Move Speed -34>","Global Damage +26, Attack Speed +18%, Move Speed -34","全局伤害 +26, 攻击速度 +18%, 移动速度 -34"
+<!MissingKey:99:Stamina Loop>,Stamina Loop,体力回路
+<!MissingKey:100:Mid-range homing ranged weapon with a quick tempo.>,Mid-range homing ranged weapon with a quick tempo.,节奏较快的中距离追踪远程武器。
+<!MissingKey:101:Star Dust>,Star Dust,星尘
+<!MissingKey:102:Demon Contract>,Demon Contract,恶魔契约
+"<!MissingKey:103:Global Damage +24, Armor -4>","Global Damage +24, Armor -4","全局伤害 +24, 护甲 -4"
+<!MissingKey:104:Ranged weapon damage +2>,Ranged weapon damage +2,远程武器伤害 +2
+<!MissingKey:105:Shield Pack (next stage HP +20)>,Shield Pack (next stage HP +20),护盾包（下关生命 +20）
+"<!MissingKey:106:Move Speed +26, Pickup Range +24, Armor -1>","Move Speed +26, Pickup Range +24, Armor -1","移动速度 +26, 拾取范围 +24, 护甲 -1"
+<!MissingKey:107:Queen of Pentacles>,Queen of Pentacles,星币王后
+<!MissingKey:108:Attack damage +1>,Attack damage +1,攻击伤害 +1
+<!MissingKey:109:Crit Lens>,Crit Lens,暴击透镜
+<!MissingKey:110:Kunai>,Kunai,苦无
+<!MissingKey:111:Armor up with slight attack speed loss>,Armor up with slight attack speed loss,护甲提升 with 少量 attack speed 降低
+<!MissingKey:112:Dagger Rusty>,Dagger Rusty,生锈匕首
+<!MissingKey:113:Heavy ranged projectile weapon with high single-hit damage.>,Heavy ranged projectile weapon with high single-hit damage.,重型弹射武器，单次命中伤害较高。
+"<!MissingKey:114:Target Range +36, Attack Speed -2%>","Target Range +36, Attack Speed -2%","索敌范围 +36, 攻击速度 -2%"
+<!MissingKey:115:Traffic Cone>,Traffic Cone,路锥
+"<!MissingKey:116:Max HP +16, Move Speed -9>","Max HP +16, Move Speed -9","最大生命 +16, 移动速度 -9"
+<!MissingKey:117:Temperance Sacrament>,Temperance Sacrament,节制圣礼
+<!MissingKey:118:Telescope>,Telescope,望远镜
+data.character.the_fool.name,The Fool,愚者
+<!MissingKey:120:Move speed +5>,Move speed +5,移动速度 +5
+<!MissingKey:121:Attack interval -9%>,Attack interval -9%,攻击间隔 -9%
+<!MissingKey:122:Attack Speed +12%>,Attack Speed +12%,攻击速度 +12%
+<!MissingKey:123:Overclock Trigger>,Overclock Trigger,超频触发器
+<!MissingKey:124:Precision Calibration>,Precision Calibration,精准校准
+<!MissingKey:125:Next stage monster drops x2>,Next stage monster drops x2,下一关怪物掉落 x2
+<!MissingKey:126:Drain Route>,Drain Route,汲取线路
+<!MissingKey:127:Study Protocol>,Study Protocol,研习协议
+<!MissingKey:128:Lifesteal scales with rarity>,Lifesteal scales with rarity,吸血 随稀有度提升
+<!MissingKey:129:Targeting range +35>,Targeting range +35,索敌范围 +35
+<!MissingKey:130:Survival Capacity +12% HP>,Survival Capacity +12% HP,生存能力 +12% 生命
+<!MissingKey:131:World Omni>,World Omni,世界全相
+<!MissingKey:132:Armor Plate>,Armor Plate,护甲板
+<!MissingKey:133:Luck +8>,Luck +8,幸运 +8
+<!MissingKey:134:Attack interval -6%>,Attack interval -6%,攻击间隔 -6%
+<!MissingKey:135:XP multiplier +10%>,XP multiplier +10%,经验倍率 +10%
+"<!MissingKey:136:Global Damage +14, Attack Speed +8%, Luck -14>","Global Damage +14, Attack Speed +8%, Luck -14","全局伤害 +14, 攻击速度 +8%, 幸运 -14"
+<!MissingKey:137:Target Range +35>,Target Range +35,索敌范围 +35
+"<!MissingKey:138:Armor +2, Move Speed -7>","Armor +2, Move Speed -7","护甲 +2, 移动速度 -7"
+<!MissingKey:139:Crit multiplier +18%>,Crit multiplier +18%,暴击倍率 +18%
+"<!MissingKey:140:Max HP +16, Armor +5, Dodge +5%, Crit Chance +5%, Luck +10, harvest +10>","Max HP +16, Armor +5, Dodge +5%, Crit Chance +5%, Luck +10, harvest +10","最大生命 +16, 护甲 +5, 闪避 +5%, 暴击率 +5%, 幸运 +10, 收获 +10"
+"<!MissingKey:141:XP Gain +8%, Luck -2>","XP Gain +8%, Luck -2","经验获取 +8%, 幸运 -2"
+"<!MissingKey:142:harvest +22, Dodge -6%>","harvest +22, Dodge -6%","收获 +22, 闪避 -6%"
+<!MissingKey:143:Base attack damage +1>,Base attack damage +1,基础攻击伤害 +1
+<!MissingKey:144:Armor +1>,Armor +1,护甲 +1
+<!MissingKey:145:Razor Sharp>,Razor Sharp,锋利剃刀
+"<!MissingKey:146:XP Gain +16%, Luck +18, HP Regen +3>","XP Gain +16%, Luck +18, HP Regen +3","经验获取 +16%, 幸运 +18, 生命回复 +3"
+"<!MissingKey:147:Max HP +3, heal +8 now>","Max HP +3, heal +8 now",最大生命 +3，立即治疗 +8
+<!MissingKey:148:Vampire Fang>,Vampire Fang,吸血獠牙
+<!MissingKey:149:Gold multiplier +10%>,Gold multiplier +10%,金币倍率 +10%
+"<!MissingKey:150:Ranged Damage +5, Dodge -3%>","Ranged Damage +5, Dodge -3%","远程伤害 +5, 闪避 -3%"
+"<!MissingKey:151:Attack Speed +5%, Max HP -2>","Attack Speed +5%, Max HP -2","攻击速度 +5%, 最大生命 -2"
+"<!MissingKey:152:XP Gain +18%, Luck +8, Global Damage -5>","XP Gain +18%, Luck +8, Global Damage -5","经验获取 +18%, 幸运 +8, 全局伤害 -5"
+<!MissingKey:153:Bottle Empty>,Bottle Empty,空瓶
+"<!MissingKey:154:Global Damage +32, harvest +16, Max HP -16>","Global Damage +32, harvest +16, Max HP -16","全局伤害 +32, 收获 +16, 最大生命 -16"
+"<!MissingKey:155:harvest +12, Move Speed -5>","harvest +12, Move Speed -5","收获 +12, 移动速度 -5"
+<!MissingKey:156:Flare Launcher>,Flare Launcher,信号弹发射器
+"<!MissingKey:157:ATK up, HP down>","ATK up, HP down","攻击提升, HP降低"
+<!MissingKey:158:Page of Wands>,Page of Wands,权杖侍从
+<!MissingKey:159:Boots Iron>,Boots Iron,铁靴
+<!MissingKey:160:Shuriken Ring>,Shuriken Ring,手里剑环
+<!MissingKey:161:Crit chance +5%>,Crit chance +5%,暴击率 +5%
+<!MissingKey:162:Damage Module>,Damage Module,伤害模块
+"<!MissingKey:163:Armor +4, Max HP +8, Move Speed -9>","Armor +4, Max HP +8, Move Speed -9","护甲 +4, 最大生命 +8, 移动速度 -9"
+<!MissingKey:164:Dodge +4%>,Dodge +4%,闪避 +4%
+<!MissingKey:165:Fortress Stance>,Fortress Stance,堡垒姿态
+data.character.the_chariot.name,The Chariot,战车
+"<!MissingKey:167:Move Speed +14, Armor -1>","Move Speed +14, Armor -1","移动速度 +14, 护甲 -1"
+<!MissingKey:168:Armor +1>,Armor +1,护甲 +1
+<!MissingKey:169:Stamina Regen +10%>,Stamina Regen +10%,体力回复 +10%
+<!MissingKey:170:Attack interval improves with rarity>,Attack interval improves with rarity,Attack interval improves 随稀有度提升
+<!MissingKey:171:Wheel Fortune>,Wheel Fortune,命运之轮
+<!MissingKey:172:Steel Pipe>,Steel Pipe,钢管
+<!MissingKey:173:Rebar Spear>,Rebar Spear,钢筋矛
+<!MissingKey:174:HP +3>,HP +3,生命 +3
+<!MissingKey:175:Long-reach linear melee thrust weapon.>,Long-reach linear melee thrust weapon.,长距离线性近战突刺武器。
+<!MissingKey:176:Shield Wood>,Shield Wood,木盾
+<!MissingKey:177:Melee weapon damage +2>,Melee weapon damage +2,近战武器伤害 +2
+<!MissingKey:178:Attack Power +8%>,Attack Power +8%,攻击力 +8%
+<!MissingKey:179:Lifesteal +2%>,Lifesteal +2%,吸血 +2%
+<!MissingKey:180:Slow high-damage heavy melee weapon with wide clear windows.>,Slow high-damage heavy melee weapon with wide clear windows.,缓慢高伤的重型近战武器，清场窗口较大。
+<!MissingKey:181:Herb Dry>,Herb Dry,干草药
+<!MissingKey:182:Dodge scales with rarity>,Dodge scales with rarity,闪避 随稀有度提升
+<!MissingKey:183:Gold gain scales with rarity>,Gold gain scales with rarity,Gold 获得 随稀有度提升
+<!MissingKey:184:Page of Swords>,Page of Swords,宝剑侍从
+<!MissingKey:185:Burst Gears>,Burst Gears,爆发齿轮
+<!MissingKey:186:Rift Boots (+18 Move Speed)>,Rift Boots (+18 Move Speed),裂隙长靴（移速 +18）
+<!MissingKey:187:Chariot Wheel>,Chariot Wheel,战车之轮
+<!MissingKey:188:Attack Speed +6%>,Attack Speed +6%,攻速 +6%
+"<!MissingKey:189:Thrown in an arc, then explodes at the landing point for area damage.>","Thrown in an arc, then explodes at the landing point for area damage.",抛物飞行后在落点爆炸，造成范围伤害。
+<!MissingKey:190:Crit chance scales with rarity>,Crit chance scales with rarity,暴击率 随稀有度提升
+<!MissingKey:191:Bullet Lead>,Bullet Lead,铅弹
+"<!MissingKey:192:Attack +2, Move Speed +4%>","Attack +2, Move Speed +4%",攻击 +2，移动速度 +4%
+<!MissingKey:193:Stamina recovery speed +10%>,Stamina recovery speed +10%,体力回复速度 +10%
+<!MissingKey:194:Inquisitor Chain>,Inquisitor Chain,审判锁链
+data.character.the_sun.name,The Sun,太阳
+"<!MissingKey:196:Global Damage +16, Attack Speed -6%>","Global Damage +16, Attack Speed -6%","全局伤害 +16, 攻击速度 -6%"
+"<!MissingKey:197:Attack Speed +14%, Gold Gain +15%, Armor -3>","Attack Speed +14%, Gold Gain +15%, Armor -3","攻击速度 +14%, 金币获取 +15%, 护甲 -3"
+<!MissingKey:198:Attack Frequency +6%>,Attack Frequency +6%,攻频 +6%
+<!MissingKey:199:Chain Whip>,Chain Whip,链鞭
+<!MissingKey:200:Small Recover>,Small Recover,小恢复
+<!MissingKey:201:Stamina regen scales with rarity>,Stamina regen scales with rarity,Stamina regen 随稀有度提升
+"<!MissingKey:202:Luck +10, Max HP -2>","Luck +10, Max HP -2","幸运 +10, 最大生命 -2"
+<!MissingKey:203:Crit Chance +5%>,Crit Chance +5%,暴击率 +5%
+<!MissingKey:204:Luck +8>,Luck +8,幸运 +8
+<!MissingKey:205:Heavy close-range melee weapon with sturdy sweeping impact.>,Heavy close-range melee weapon with sturdy sweeping impact.,重型近战扫击武器，拥有扎实的击退反馈。
+<!MissingKey:206:Damage Chip>,Damage Chip,伤害芯片
+"<!MissingKey:207:HP Regen +1, Global Damage -2>","HP Regen +1, Global Damage -2","生命回复 +1, 全局伤害 -2"
+<!MissingKey:208:Move Speed +5>,Move Speed +5,移速 +5
+<!MissingKey:209:Beads Meditation>,Beads Meditation,冥想念珠
+"<!MissingKey:210:Crit Chance +12%, HP Regen -4>","Crit Chance +12%, HP Regen -4","暴击率 +12%, 生命回复 -4"
+<!MissingKey:211:Knight of Wands>,Knight of Wands,权杖骑士
+<!MissingKey:212:Revenge Arrow>,Revenge Arrow,复仇箭
+<!MissingKey:213:Wide melee sweep weapon for crowd control.>,Wide melee sweep weapon for crowd control.,宽范围近战横扫武器，适合清理群怪。
+<!MissingKey:214:Rabbit Foot>,Rabbit Foot,兔脚
+"<!MissingKey:215:Crit Chance +4%, Armor -1>","Crit Chance +4%, Armor -1","暴击率 +4%, 护甲 -1"
+<!MissingKey:216:High mobility and risky defense>,High mobility and risky defense,高机动，容错较低
+<!MissingKey:217:Fast melee thrust weapon with quick close-range pressure.>,Fast melee thrust weapon with quick close-range pressure.,快速近战突刺武器，适合贴身压制。
+<!MissingKey:218:Mirror Crude>,Mirror Crude,粗糙镜片
+"<!MissingKey:219:Dodge +14%, Max HP -8>","Dodge +14%, Max HP -8","闪避 +14%, 最大生命 -8"
+<!MissingKey:220:Resource Cycle +10%>,Resource Cycle +10%,资源循环 +10%
+<!MissingKey:221:Broker Contract: Greedy>,Broker Contract: Greedy,经纪人契约：贪婪
+data.character.the_chariot.passive.name,Iron Wheel,铁轮推进
+"<!MissingKey:223:Max HP +42, Global Damage -16>","Max HP +42, Global Damage -16","最大生命 +42, 全局伤害 -16"
+<!MissingKey:224:Reliable close-range heavy strikes.>,Reliable close-range heavy strikes.,可靠的近距离重击武器。
+<!MissingKey:225:Lens Shard>,Lens Shard,透镜碎片
+<!MissingKey:226:Armor +1.5>,Armor +1.5,护甲 +1.5
+<!MissingKey:227:Crit chance +3%>,Crit chance +3%,暴击率 +3%
+<!MissingKey:228:Yield Efficiency +8%>,Yield Efficiency +8%,收益效率 +8%
+"<!MissingKey:229:Attack Speed +5%, Move Speed +9, Armor -2>","Attack Speed +5%, Move Speed +9, Armor -2","攻击速度 +5%, 移动速度 +9, 护甲 -2"
+<!MissingKey:230:Fortune Protocol>,Fortune Protocol,幸运协议
+<!MissingKey:231:Crown Thorn>,Crown Thorn,荆棘王冠
+<!MissingKey:232:Candle Ritual>,Candle Ritual,仪式蜡烛
+<!MissingKey:233:Dodge chance +4%>,Dodge chance +4%,闪避 chance +4%
+<!MissingKey:234:Move speed and range scale with rarity>,Move speed and range scale with rarity,Move speed，range scale 随稀有度提升
+<!MissingKey:235:Whetstone Heavy>,Whetstone Heavy,重磨刀石
+<!MissingKey:236:HP +2>,HP +2,生命 +2
+<!MissingKey:237:Crit Damage +18%>,Crit Damage +18%,暴伤 +18%
+<!MissingKey:238:Pope Robe>,Pope Robe,教皇长袍
+<!MissingKey:239:Death Scythe>,Death Scythe,死神镰刀
+<!MissingKey:240:Attack Speed +9%>,Attack Speed +9%,攻速 +9%
+<!MissingKey:241:Potion Strange>,Potion Strange,奇异药剂
+<!MissingKey:242:Astronomy Orb>,Astronomy Orb,天文宝珠
+"<!MissingKey:243:Target Range +72, Ranged Damage +4, Dodge -3%>","Target Range +72, Ranged Damage +4, Dodge -3%","索敌范围 +72, 远程伤害 +4, 闪避 -3%"
+<!MissingKey:244:Balanced stats with tempo control>,Balanced stats with tempo control,均衡属性，节奏控制
+"<!MissingKey:245:ATK +2, HP -1, Crit +6%>","ATK +2, HP -1, Crit +6%","攻击 +2, HP -1, Crit +6%"
+data.character.the_chariot.passive.desc,After moving continuously,持续移动后进入推进状态，获得移动速度和护甲加成；停下后失效。
+<!MissingKey:247:Stake Tough>,Stake Tough,坚韧木桩
+<!MissingKey:248:Melee Damage +2>,Melee Damage +2,近战伤害 +2
+<!MissingKey:249:Meteor Hammer>,Meteor Hammer,流星锤
+"<!MissingKey:250:Dodge +4%, Global Damage -2>","Dodge +4%, Global Damage -2","闪避 +4%, 全局伤害 -2"
+<!MissingKey:251:Lifesteal +3%>,Lifesteal +3%,吸血 +3%
+<!MissingKey:252:Page of Pentacles>,Page of Pentacles,星币侍从
+<!MissingKey:253:Seer: Bias Economy>,Seer: Bias Economy,先知：经济偏置
+<!MissingKey:254:Attack +1>,Attack +1,攻击 +1
+<!MissingKey:255:Page of Cups>,Page of Cups,圣杯侍从
+data.character.the_fool.passive.name,Fate Bend,命运偏斜
+"<!MissingKey:257:Armor +2, Dodge -0.5%>","Armor +2, Dodge -0.5%","护甲 +2, 闪避 -0.5%"
+<!MissingKey:258:Knight of Swords>,Knight of Swords,宝剑骑士
+"<!MissingKey:259:Lifesteal +2.5%, HP Regen +2, Global Damage -4>","Lifesteal +2.5%, HP Regen +2, Global Damage -4","吸血 +2.5%, 生命回复 +2, 全局伤害 -4"
+<!MissingKey:260:King of Cups>,King of Cups,圣杯国王
+<!MissingKey:261:Iron Oath>,Iron Oath,铁之誓约
+<!MissingKey:262:Alchemist Crucible>,Alchemist Crucible,炼金坩埚
+<!MissingKey:263:Attack speed +8%>,Attack speed +8%,攻击速度 +8%
+<!MissingKey:264:Cursed Eye>,Cursed Eye,诅咒之眼
+<!MissingKey:265:Queen of Swords>,Queen of Swords,宝剑王后
+<!MissingKey:266:Heal and gain max HP>,Heal and gain max HP,治疗，获得 max HP
+<!MissingKey:267:Knight of Cups>,Knight of Cups,圣杯骑士

@@ -1,0 +1,139 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dgtajm4a7rd7s" path="res://scripts/ui/shop_scene.gd" id="1"]
+
+[node name="ShopScene" type="Control" unique_id=394214378]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1995450038]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07, 0.09, 0.11, 1)
+
+[node name="Root" type="MarginContainer" parent="." unique_id=1234054458]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainVBox" type="VBoxContainer" parent="Root" unique_id=1368949236]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopBar" type="HBoxContainer" parent="Root/MainVBox" unique_id=396823481]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="GoldLabel" type="Label" parent="Root/MainVBox/TopBar" unique_id=794128278]
+layout_mode = 2
+text = "Gold: 0"
+
+[node name="WaveLabel" type="Label" parent="Root/MainVBox/TopBar" unique_id=927786943]
+layout_mode = 2
+text = "Wave 1 Shop"
+
+[node name="SpacerTop" type="Control" parent="Root/MainVBox/TopBar" unique_id=892780774]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RefreshButton" type="Button" parent="Root/MainVBox/TopBar" unique_id=525346773]
+layout_mode = 2
+text = "Refresh (20G)"
+
+[node name="LockButton" type="Button" parent="Root/MainVBox/TopBar" unique_id=696300714]
+layout_mode = 2
+text = "Lock: OFF"
+
+[node name="MidRow" type="HBoxContainer" parent="Root/MainVBox" unique_id=203106023]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="OffersPanel" type="PanelContainer" parent="Root/MainVBox/MidRow" unique_id=584132234]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="OffersMargin" type="MarginContainer" parent="Root/MainVBox/MidRow/OffersPanel" unique_id=66577152]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="OffersGrid" type="GridContainer" parent="Root/MainVBox/MidRow/OffersPanel/OffersMargin" unique_id=1679304863]
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 4
+
+[node name="RightPanel" type="PanelContainer" parent="Root/MainVBox/MidRow" unique_id=112814002]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="RightMargin" type="MarginContainer" parent="Root/MainVBox/MidRow/RightPanel" unique_id=328795488]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="AttrLabel" type="RichTextLabel" parent="Root/MainVBox/MidRow/RightPanel/RightMargin" unique_id=1263103635]
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+text = "[b]Stats[/b]"
+fit_content = true
+
+[node name="BottomPanel" type="PanelContainer" parent="Root/MainVBox" unique_id=2059444374]
+custom_minimum_size = Vector2(0, 210)
+layout_mode = 2
+
+[node name="BottomMargin" type="MarginContainer" parent="Root/MainVBox/BottomPanel" unique_id=2039735090]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="BottomVBox" type="VBoxContainer" parent="Root/MainVBox/BottomPanel/BottomMargin" unique_id=1759096813]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BottomContentRow" type="HBoxContainer" parent="Root/MainVBox/BottomPanel/BottomMargin/BottomVBox" unique_id=805103147]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="BottomActions" type="HBoxContainer" parent="Root/MainVBox/BottomPanel/BottomMargin/BottomVBox" unique_id=1622603317]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HintLabel" type="Label" parent="Root/MainVBox/BottomPanel/BottomMargin/BottomVBox/BottomActions" unique_id=853908164]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Shop ready."
+autowrap_mode = 3
+clip_text = true
+
+[node name="NextWaveButton" type="Button" parent="Root/MainVBox/BottomPanel/BottomMargin/BottomVBox/BottomActions" unique_id=978313817]
+layout_mode = 2
+text = "Start Next Wave"

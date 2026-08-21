@@ -1,0 +1,54 @@
+GDRE Tools v2.6.3
+Windows 10.0.26200, NVIDIA GeForce RTX 5060 Laptop GPU, vulkan
+Opening file: D:/BaiduNetdiskDownload/TeleTarot/TeleTarot.exe
+Loaded 207 imported files
+Detected Engine Version: 4.6.2
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Verified 432 files, no errors detected!
+Extracted 432 files, no errors detected!
+Loading resource strings, this may take a while!!
+Resource strings loaded!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     56
+Scripts not decompiled:                 0
+Imported resources for export session:  207
+Successfully converted:                 207
+Lossy:                                  3
+Rewrote metadata:                       133
+Non-importable conversions:             2
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+------
+
+The following files were converted and saved to a non-original path, but did not have their import data rewritten.
+These files will not be re-imported when loading the project.
+res://i18n/data_strings.en_US.translation to res://.assets/i18n/data_strings.csv
+res://i18n/ui_strings.en_US.translation to res://.assets/i18n/ui_strings.csv
+
+
+
+---------------------------------IMPORTANT NOTES----------------------------------
+
+
+Translation Export Incomplete:
+Could not recover 259/268 keys for res://i18n/data_strings.csv
+Too inaccurate, saved data_strings.csv to res://.assets/i18n/data_strings.csv
+Could not recover 96/483 keys for res://i18n/ui_strings.csv
+Too inaccurate, saved ui_strings.csv to res://.assets/i18n/ui_strings.csv
+
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.6.2 to edit the project.
+
+*******************************************************************************
+

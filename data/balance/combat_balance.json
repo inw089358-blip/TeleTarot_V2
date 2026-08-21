@@ -1,0 +1,1337 @@
+{
+    "global": {
+        "combat": {
+            "initial_enemy_count": 8,
+            "enemy_min_spawn_radius": 400,
+            "enemy_max_spawn_radius": 620,
+            "arena_half_extents": {
+                "x": 620,
+                "y": 340
+            },
+            "elite_spawn_relief_duration": 8,
+            "elite_spawn_relief_multiplier": 1.2,
+            "auto_attack_interval": 0.38,
+            "auto_attack_base_damage": 2,
+            "bullet_speed": 480,
+            "contact_damage_default": 1,
+            "contact_damage_interval": 0.55,
+            "xp_curve_level_offset": 3,
+            "xp_curve_base_multiplier": 4.5,
+            "xp_required_min": 1,
+            "attack_flat_to_global_attack_percent": 3,
+            "crit_multiplier_to_crit_chance_ratio": 0.12,
+            "luck_rarity_step": 0.012,
+            "harvest_wave_gold_per_point": 0.8,
+            "hp_regen_tick_interval_seconds": 3.5,
+            "level_up_max_hp_bonus": 1,
+            "level_up_current_hp_bonus": 1,
+            "reward_target_range_bonus": 50,
+            "reward_attack_damage_bonus": 1,
+            "reward_move_speed_bonus": 8,
+            "attribute_rules": {
+                "armor_scale": 8,
+                "armor_min": -10,
+                "armor_max": 30,
+                "dodge_min": 0,
+                "dodge_max": 0.6,
+                "attack_speed_min": 0.3,
+                "attack_speed_max": 2.5,
+                "crit_chance_min": 0,
+                "crit_chance_max": 0.75,
+                "crit_multiplier_min": 1.5,
+                "crit_multiplier_max": 3,
+                "lifesteal_min": 0,
+                "lifesteal_max": 0.25,
+                "global_attack_percent_min": -80,
+                "global_attack_percent_max": 500,
+                "luck_min": -20,
+                "luck_max": 100,
+                "harvest_min": -50,
+                "harvest_max": 300,
+                "hp_regen_min": 0,
+                "hp_regen_max": 100,
+                "xp_gain_mult_min": 1,
+                "xp_gain_mult_max": 1.8
+            },
+            "gold_drop": {
+                "melee": 1,
+                "ranged": 2,
+                "elite": 8
+            }
+        }
+    },
+    "characters": {
+        "the_fool": {
+            "move_speed": 170,
+            "max_hp": 10,
+            "base_target_range": 305,
+            "armor": 0,
+            "dodge_chance": 0.04,
+            "attack_speed_mult": 1.08,
+            "crit_chance": 0.07,
+            "lifesteal": 0,
+            "luck": 6,
+            "harvest": 0,
+            "xp_gain_mult": 1.02,
+            "xp_required_mult": 0.98
+        },
+        "the_chariot": {
+            "move_speed": 160,
+            "max_hp": 13,
+            "base_target_range": 265,
+            "armor": 3,
+            "dodge_chance": 0,
+            "attack_speed_mult": 0.96,
+            "crit_chance": 0.03,
+            "lifesteal": 0,
+            "luck": 0,
+            "harvest": 0,
+            "xp_gain_mult": 1,
+            "xp_required_mult": 1.05
+        },
+        "the_sun": {
+            "move_speed": 165,
+            "max_hp": 9,
+            "base_target_range": 335,
+            "armor": 0,
+            "dodge_chance": 0,
+            "attack_speed_mult": 0.98,
+            "crit_chance": 0.08,
+            "lifesteal": 0.04,
+            "luck": 0,
+            "harvest": 0,
+            "xp_gain_mult": 1.05,
+            "xp_required_mult": 0.97
+        }
+    },
+    "enemies": {
+        "melee": {
+            "move_speed": 155,
+            "max_hp": 12,
+            "xp_drop": 3,
+            "body_radius": 11,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/pixel_snapper/pixel-snapper_chroma.png",
+                "hframes": 4,
+                "vframes": 4,
+                "move_frames": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                ],
+                "anim_fps": 10,
+                "death_frames": [
+                    8,
+                    9,
+                    10,
+                    11
+                ],
+                "death_anim_fps": 10,
+                "death_hold_seconds": 0.1,
+                "flip_with_velocity": true,
+                "scale": 1
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "ranged": {
+            "move_speed": 115,
+            "max_hp": 10,
+            "xp_drop": 4,
+            "desired_min_distance": 240,
+            "desired_max_distance": 320,
+            "attack_cooldown": 2.55,
+            "attack_windup": 0.5,
+            "attack_damage": 1,
+            "projectile_speed": 220,
+            "projectile_radius": 4.5,
+            "projectile_life_time": 4,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/ranged_glitch/battle_sheet.png",
+                "hframes": 4,
+                "vframes": 4,
+                "move_frames": [
+                    0,
+                    1,
+                    2,
+                    3
+                ],
+                "anim_fps": 8,
+                "scale": 1.1,
+                "death_frames": [
+                    12,
+                    13,
+                    14,
+                    15
+                ],
+                "death_anim_fps": 12
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "barrage": {
+            "move_speed": 110,
+            "max_hp": 15,
+            "xp_drop": 5,
+            "desired_min_distance": 190,
+            "desired_max_distance": 280,
+            "ring_attack_cooldown": 3.1,
+            "ring_windup": 0.35,
+            "ring_projectile_count": 6,
+            "ring_projectile_damage": 1,
+            "ring_projectile_speed": 210,
+            "ring_projectile_radius": 5,
+            "ring_projectile_life_time": 4.2,
+            "ring_rotation_step_deg": 14,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/barrage_glitch/battle_sheet.png",
+                "hframes": 4,
+                "vframes": 4,
+                "move_frames": [
+                    4,
+                    5,
+                    6,
+                    7
+                ],
+                "anim_fps": 8,
+                "death_frames": [
+                    12,
+                    13,
+                    14,
+                    15
+                ],
+                "death_anim_fps": 12,
+                "scale": 1.25
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "elite_warden": {
+            "move_speed": 105,
+            "max_hp": 54,
+            "xp_drop": 20,
+            "desired_min_distance": 230,
+            "desired_max_distance": 340,
+            "shield_interval": 8,
+            "shield_duration": 3,
+            "shield_damage_reduction": 0.55,
+            "heavy_bolt_interval": 2.4,
+            "heavy_bolt_damage": 3,
+            "heavy_bolt_speed": 220,
+            "tri_burst_interval": 7.2,
+            "tri_burst_damage": 3,
+            "tri_burst_speed": 210,
+            "tri_burst_angle_deg": 15,
+            "static_mine_interval": 5.4,
+            "static_mine_warning": 1,
+            "static_mine_radius": 46,
+            "static_mine_damage": 3,
+            "shield_shock_projectile_count": 10,
+            "shield_shock_damage": 2,
+            "shield_shock_speed": 180,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/boss/glitch_core/battle_sheet.png",
+                "hframes": 6,
+                "vframes": 6,
+                "move_frames": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "anim_fps": 10,
+                "death_frames": [
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35
+                ],
+                "death_anim_fps": 14,
+                "scale": 0.36,
+                "elite_scale_multiplier": 1,
+                "apply_elite_tint": false
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "fast_melee": {
+            "move_speed": 210,
+            "max_hp": 7,
+            "xp_drop": 3,
+            "body_radius": 9.5,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/pixel_stalker/pixel_stalker_sheet.png",
+                "hframes": 10,
+                "vframes": 4,
+                "move_frames": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9
+                ],
+                "anim_fps": 12,
+                "death_frames": [
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                ],
+                "death_anim_fps": 14,
+                "death_hold_seconds": 0.12,
+                "flip_with_velocity": true,
+                "scale": 1.05
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "splitter": {
+            "move_speed": 175,
+            "max_hp": 10,
+            "xp_drop": 4,
+            "body_radius": 10,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/pixel_stalker/pixel_stalker_sheet.png",
+                "hframes": 10,
+                "vframes": 4,
+                "move_frames": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9
+                ],
+                "anim_fps": 10,
+                "death_frames": [
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                ],
+                "death_anim_fps": 14,
+                "death_hold_seconds": 0.1,
+                "flip_with_velocity": true,
+                "scale": 0.92,
+                "tint": "#ff59c8"
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "sniper": {
+            "move_speed": 90,
+            "max_hp": 12,
+            "xp_drop": 5,
+            "body_radius": 10,
+            "desired_min_distance": 330,
+            "desired_max_distance": 440,
+            "attack_cooldown": 3.4,
+            "attack_windup": 0.82,
+            "attack_damage": 2,
+            "projectile_speed": 420,
+            "projectile_radius": 4,
+            "projectile_life_time": 3.2,
+            "warning_length": 720,
+            "warning_width": 22,
+            "projectile_tint": "#92eaff",
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/ranged_glitch/battle_sheet.png",
+                "hframes": 4,
+                "vframes": 4,
+                "move_frames": [
+                    4,
+                    5,
+                    6,
+                    7
+                ],
+                "anim_fps": 6,
+                "scale": 0.98,
+                "tint": "#b8f4ff",
+                "death_frames": [
+                    12,
+                    13,
+                    14,
+                    15
+                ],
+                "death_anim_fps": 12
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "mine_seeder": {
+            "move_speed": 115,
+            "max_hp": 14,
+            "xp_drop": 5,
+            "body_radius": 12,
+            "desired_min_distance": 170,
+            "desired_max_distance": 260,
+            "mine_interval": 4.2,
+            "mine_warning": 1.05,
+            "mine_radius": 42,
+            "mine_damage": 1,
+            "mine_offset_min": 20,
+            "mine_offset_max": 110,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/barrage_glitch/battle_sheet.png",
+                "hframes": 4,
+                "vframes": 4,
+                "move_frames": [
+                    8,
+                    9,
+                    10,
+                    11
+                ],
+                "anim_fps": 7,
+                "death_frames": [
+                    12,
+                    13,
+                    14,
+                    15
+                ],
+                "death_anim_fps": 12,
+                "scale": 1.08,
+                "tint": "#baff55"
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "charger": {
+            "move_speed": 120,
+            "max_hp": 30,
+            "xp_drop": 7,
+            "body_radius": 15,
+            "charge_trigger_distance": 220,
+            "charge_cooldown": 4.2,
+            "charge_windup": 0.65,
+            "charge_duration": 0.52,
+            "charge_recover": 0.45,
+            "charge_speed": 340,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/barrage_glitch/battle_sheet.png",
+                "hframes": 4,
+                "vframes": 4,
+                "move_frames": [
+                    0,
+                    2,
+                    3,
+                    7
+                ],
+                "anim_fps": 10,
+                "death_frames": [
+                    12,
+                    13,
+                    14,
+                    15
+                ],
+                "death_anim_fps": 12,
+                "death_hold_seconds": 0.12,
+                "flip_with_velocity": true,
+                "scale": 1.35,
+                "tint": "#ff6a4f"
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "elite_rift_charger": {
+            "move_speed": 135,
+            "max_hp": 64,
+            "xp_drop": 22,
+            "body_radius": 23,
+            "charge_trigger_distance": 300,
+            "charge_cooldown": 3.8,
+            "charge_windup": 1,
+            "charge_duration": 0.72,
+            "charge_recover": 0.7,
+            "charge_speed": 430,
+            "warning_length": 760,
+            "warning_width": 58,
+            "shock_projectile_count": 10,
+            "shock_projectile_damage": 2,
+            "shock_projectile_speed": 190,
+            "flank_distance": 230,
+            "flank_strength": 0.44,
+            "charge_lead_factor": 0.42,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/enemies/barrage_glitch/battle_sheet.png",
+                "hframes": 4,
+                "vframes": 4,
+                "move_frames": [
+                    0,
+                    2,
+                    3,
+                    7
+                ],
+                "anim_fps": 10,
+                "death_frames": [
+                    12,
+                    13,
+                    14,
+                    15
+                ],
+                "death_anim_fps": 12,
+                "scale": 1.75,
+                "elite_scale_multiplier": 1,
+                "tint": "#ff5126"
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        },
+        "elite_clockwork_seer": {
+            "move_speed": 105,
+            "max_hp": 58,
+            "xp_drop": 22,
+            "body_radius": 22,
+            "desired_min_distance": 155,
+            "desired_max_distance": 260,
+            "burst_interval": 2.2,
+            "burst_damage": 2,
+            "burst_speed": 230,
+            "burst_angle_deg": 18,
+            "strike_interval": 4.2,
+            "strike_warning": 1.05,
+            "strike_radius": 52,
+            "strike_damage": 3,
+            "radial_interval": 6.4,
+            "radial_count": 12,
+            "radial_damage": 2,
+            "radial_speed": 190,
+            "visual": {
+                "sprite_sheet_path": "res://sprite/boss/glitch_core/battle_sheet.png",
+                "hframes": 6,
+                "vframes": 6,
+                "move_frames": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11
+                ],
+                "anim_fps": 8,
+                "death_frames": [
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35
+                ],
+                "death_anim_fps": 14,
+                "scale": 0.34,
+                "elite_scale_multiplier": 1,
+                "tint": "#72f2ff"
+            },
+            "hit_sfx_path": "res://audio/Hit8.wav",
+            "hit_sfx_volume_db": -7,
+            "hit_sfx_cooldown": 0.08
+        }
+    },
+    "stages": {
+        "stage_001": {
+            "stage_id": "stage_001",
+            "is_boss_stage": false,
+            "background_key": "tutorial",
+            "spawn_profile": {
+                "target_duration": 20,
+                "spawn_interval_start": 1.28,
+                "spawn_interval_end": 0.92,
+                "max_enemy_count": 23
+            },
+            "waves": [
+                {
+                    "duration": 20,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 1,
+                "fast_melee_weight": 0.05,
+                "charger_weight": 0,
+                "ranged_weight": 0.15,
+                "barrage_weight": 0
+            },
+            "enemy_hp_multiplier": 1.15,
+            "enemy_move_speed_multiplier": 1,
+            "enemy_damage_multiplier": 1,
+            "resource_profile": {
+                "xp_drop_multiplier": 1.3,
+                "gold_drop_multiplier": 1.25
+            },
+            "next_stage_id": "stage_002"
+        },
+        "stage_002": {
+            "stage_id": "stage_002",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 25,
+                "spawn_interval_start": 1.1,
+                "spawn_interval_end": 0.81,
+                "max_enemy_count": 31
+            },
+            "waves": [
+                {
+                    "duration": 25,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.85,
+                "fast_melee_weight": 0.15,
+                "charger_weight": 0,
+                "ranged_weight": 0.2,
+                "barrage_weight": 0.05
+            },
+            "enemy_hp_multiplier": 1.2,
+            "enemy_move_speed_multiplier": 1.01,
+            "enemy_damage_multiplier": 1.05,
+            "resource_profile": {
+                "xp_drop_multiplier": 1.3,
+                "gold_drop_multiplier": 1.25
+            },
+            "next_stage_id": "stage_003"
+        },
+        "stage_003": {
+            "stage_id": "stage_003",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 30,
+                "spawn_interval_start": 0.95,
+                "spawn_interval_end": 0.72,
+                "max_enemy_count": 39
+            },
+            "waves": [
+                {
+                    "duration": 30,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.77,
+                "fast_melee_weight": 0.18,
+                "charger_weight": 0,
+                "ranged_weight": 0.25,
+                "barrage_weight": 0.1
+            },
+            "enemy_hp_multiplier": 1.24,
+            "enemy_move_speed_multiplier": 1.03,
+            "enemy_damage_multiplier": 1.15,
+            "resource_profile": {
+                "xp_drop_multiplier": 1.25,
+                "gold_drop_multiplier": 1.2
+            },
+            "next_stage_id": "stage_004"
+        },
+        "stage_004": {
+            "stage_id": "stage_004",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 35,
+                "spawn_interval_start": 0.84,
+                "spawn_interval_end": 0.63,
+                "max_enemy_count": 47
+            },
+            "waves": [
+                {
+                    "duration": 35,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.71,
+                "fast_melee_weight": 0.19,
+                "charger_weight": 0,
+                "ranged_weight": 0.3,
+                "barrage_weight": 0.15,
+                "splitter_weight": 0.05
+            },
+            "enemy_hp_multiplier": 1.29,
+            "enemy_move_speed_multiplier": 1.05,
+            "enemy_damage_multiplier": 1.25,
+            "resource_profile": {
+                "xp_drop_multiplier": 1.25,
+                "gold_drop_multiplier": 1.2
+            },
+            "next_stage_id": "stage_005"
+        },
+        "stage_005": {
+            "stage_id": "stage_005",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 40,
+                "spawn_interval_start": 0.76,
+                "spawn_interval_end": 0.56,
+                "max_enemy_count": 57
+            },
+            "waves": [
+                {
+                    "duration": 40,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.65,
+                "fast_melee_weight": 0.2,
+                "charger_weight": 0,
+                "ranged_weight": 0.35,
+                "barrage_weight": 0.2,
+                "splitter_weight": 0.07
+            },
+            "enemy_hp_multiplier": 1.35,
+            "enemy_move_speed_multiplier": 1.07,
+            "enemy_damage_multiplier": 1.4,
+            "resource_profile": {
+                "xp_drop_multiplier": 1.18,
+                "gold_drop_multiplier": 1.15
+            },
+            "next_stage_id": "stage_006"
+        },
+        "stage_006": {
+            "stage_id": "stage_006",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 45,
+                "spawn_interval_start": 0.69,
+                "spawn_interval_end": 0.51,
+                "max_enemy_count": 68
+            },
+            "waves": [
+                {
+                    "duration": 45,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.6,
+                "fast_melee_weight": 0.2,
+                "charger_weight": 0,
+                "ranged_weight": 0.4,
+                "barrage_weight": 0.25,
+                "splitter_weight": 0.08,
+                "sniper_weight": 0.04
+            },
+            "enemy_hp_multiplier": 1.41,
+            "enemy_move_speed_multiplier": 1.14,
+            "enemy_damage_multiplier": 1.5,
+            "resource_profile": {
+                "xp_drop_multiplier": 1.18,
+                "gold_drop_multiplier": 1.15
+            },
+            "next_stage_id": "stage_007"
+        },
+        "stage_007": {
+            "stage_id": "stage_007",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 50,
+                "spawn_interval_start": 0.65,
+                "spawn_interval_end": 0.48,
+                "max_enemy_count": 75
+            },
+            "waves": [
+                {
+                    "duration": 50,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.55,
+                "fast_melee_weight": 0.2,
+                "charger_weight": 0,
+                "ranged_weight": 0.45,
+                "barrage_weight": 0.3,
+                "splitter_weight": 0.1,
+                "sniper_weight": 0.05
+            },
+            "enemy_hp_multiplier": 1.5,
+            "enemy_move_speed_multiplier": 1.16,
+            "enemy_damage_multiplier": 1.6,
+            "next_stage_id": "stage_008"
+        },
+        "stage_008": {
+            "stage_id": "stage_008",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 55,
+                "spawn_interval_start": 0.62,
+                "spawn_interval_end": 0.44,
+                "max_enemy_count": 83
+            },
+            "waves": [
+                {
+                    "duration": 55,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.5,
+                "fast_melee_weight": 0.19,
+                "charger_weight": 0.06,
+                "ranged_weight": 0.5,
+                "barrage_weight": 0.35,
+                "splitter_weight": 0.1,
+                "sniper_weight": 0.06,
+                "mine_seeder_weight": 0.04
+            },
+            "enemy_hp_multiplier": 1.59,
+            "enemy_move_speed_multiplier": 1.18,
+            "enemy_damage_multiplier": 1.7,
+            "next_stage_id": "stage_009"
+        },
+        "stage_009": {
+            "stage_id": "stage_009",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 0.58,
+                "spawn_interval_end": 0.4,
+                "max_enemy_count": 91
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.45,
+                "fast_melee_weight": 0.19,
+                "charger_weight": 0.08,
+                "ranged_weight": 0.55,
+                "barrage_weight": 0.4,
+                "splitter_weight": 0.11,
+                "sniper_weight": 0.07,
+                "mine_seeder_weight": 0.05
+            },
+            "enemy_hp_multiplier": 1.68,
+            "enemy_move_speed_multiplier": 1.2,
+            "enemy_damage_multiplier": 1.8,
+            "next_stage_id": "stage_010"
+        },
+        "stage_010": {
+            "stage_id": "stage_010",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 0.55,
+                "spawn_interval_end": 0.37,
+                "max_enemy_count": 99
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.41,
+                "fast_melee_weight": 0.18,
+                "charger_weight": 0.1,
+                "ranged_weight": 0.6,
+                "barrage_weight": 0.45,
+                "splitter_weight": 0.11,
+                "sniper_weight": 0.08,
+                "mine_seeder_weight": 0.06
+            },
+            "enemy_hp_multiplier": 1.78,
+            "enemy_move_speed_multiplier": 1.22,
+            "enemy_damage_multiplier": 1.9,
+            "next_stage_id": "stage_011"
+        },
+        "stage_011": {
+            "stage_id": "stage_011",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 4.4,
+                "spawn_interval_end": 3.4,
+                "max_enemy_count": 110,
+                "spawn_batch_start": 9,
+                "spawn_batch_end": 13
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.46,
+                "fast_melee_weight": 0.2,
+                "charger_weight": 0.15,
+                "ranged_weight": 0.38,
+                "barrage_weight": 0.14,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.04,
+                "mine_seeder_weight": 0.03
+            },
+            "enemy_hp_multiplier": 2.5,
+            "enemy_move_speed_multiplier": 1.26,
+            "enemy_damage_multiplier": 2,
+            "next_stage_id": "stage_012",
+            "elite_schedule": {
+                "first_spawn_time": 1,
+                "respawn_check_interval": 9999,
+                "max_alive": 1,
+                "elite_hp_override": 8000,
+                "elite_pool": [
+                    {
+                        "type": "elite_warden",
+                        "weight": 1
+                    },
+                    {
+                        "type": "elite_rift_charger",
+                        "weight": 1
+                    }
+                ]
+            }
+        },
+        "stage_012": {
+            "stage_id": "stage_012",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 4.2,
+                "spawn_interval_end": 3.2,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 13,
+                "spawn_batch_end": 16
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.43,
+                "fast_melee_weight": 0.2,
+                "charger_weight": 0.17,
+                "ranged_weight": 0.42,
+                "barrage_weight": 0.16,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.05,
+                "mine_seeder_weight": 0.04
+            },
+            "enemy_hp_multiplier": 2.8,
+            "enemy_move_speed_multiplier": 1.27,
+            "enemy_damage_multiplier": 2.1,
+            "next_stage_id": "stage_013"
+        },
+        "stage_013": {
+            "stage_id": "stage_013",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 4,
+                "spawn_interval_end": 3,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 14,
+                "spawn_batch_end": 17
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.4,
+                "fast_melee_weight": 0.19,
+                "charger_weight": 0.18,
+                "ranged_weight": 0.46,
+                "barrage_weight": 0.18,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.06,
+                "mine_seeder_weight": 0.05
+            },
+            "enemy_hp_multiplier": 3.1,
+            "enemy_move_speed_multiplier": 1.28,
+            "enemy_damage_multiplier": 2.2,
+            "next_stage_id": "stage_014"
+        },
+        "stage_014": {
+            "stage_id": "stage_014",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 3.8,
+                "spawn_interval_end": 2.8,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 15,
+                "spawn_batch_end": 18
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.38,
+                "fast_melee_weight": 0.18,
+                "charger_weight": 0.19,
+                "ranged_weight": 0.5,
+                "barrage_weight": 0.2,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.06,
+                "mine_seeder_weight": 0.05
+            },
+            "enemy_hp_multiplier": 3.5,
+            "enemy_move_speed_multiplier": 1.29,
+            "enemy_damage_multiplier": 2.3,
+            "next_stage_id": "stage_015",
+            "elite_schedule": {
+                "first_spawn_time": 1,
+                "respawn_check_interval": 9999,
+                "max_alive": 1,
+                "elite_hp_override": 10000,
+                "elite_pool": [
+                    {
+                        "type": "elite_warden",
+                        "weight": 1
+                    },
+                    {
+                        "type": "elite_rift_charger",
+                        "weight": 1
+                    },
+                    {
+                        "type": "elite_clockwork_seer",
+                        "weight": 1
+                    }
+                ]
+            }
+        },
+        "stage_015": {
+            "stage_id": "stage_015",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 3.6,
+                "spawn_interval_end": 2.6,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 16,
+                "spawn_batch_end": 19
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.36,
+                "fast_melee_weight": 0.18,
+                "charger_weight": 0.2,
+                "ranged_weight": 0.54,
+                "barrage_weight": 0.22,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.07,
+                "mine_seeder_weight": 0.06
+            },
+            "enemy_hp_multiplier": 4,
+            "enemy_move_speed_multiplier": 1.3,
+            "enemy_damage_multiplier": 2.4,
+            "next_stage_id": "stage_016",
+            "elite_schedule": {
+                "first_spawn_time": 1,
+                "respawn_check_interval": 9999,
+                "max_alive": 1,
+                "elite_hp_override": 11000,
+                "elite_pool": [
+                    {
+                        "type": "elite_rift_charger",
+                        "weight": 1
+                    },
+                    {
+                        "type": "elite_clockwork_seer",
+                        "weight": 1
+                    }
+                ]
+            }
+        },
+        "stage_016": {
+            "stage_id": "stage_016",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 3.4,
+                "spawn_interval_end": 2.4,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 17,
+                "spawn_batch_end": 20
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.34,
+                "fast_melee_weight": 0.17,
+                "charger_weight": 0.21,
+                "ranged_weight": 0.58,
+                "barrage_weight": 0.24,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.08,
+                "mine_seeder_weight": 0.06
+            },
+            "enemy_hp_multiplier": 4.5,
+            "enemy_move_speed_multiplier": 1.31,
+            "enemy_damage_multiplier": 2.5,
+            "next_stage_id": "stage_017"
+        },
+        "stage_017": {
+            "stage_id": "stage_017",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 3.2,
+                "spawn_interval_end": 2.2,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 18,
+                "spawn_batch_end": 22
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.32,
+                "fast_melee_weight": 0.16,
+                "charger_weight": 0.22,
+                "ranged_weight": 0.62,
+                "barrage_weight": 0.26,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.09,
+                "mine_seeder_weight": 0.07
+            },
+            "enemy_hp_multiplier": 5.1,
+            "enemy_move_speed_multiplier": 1.32,
+            "enemy_damage_multiplier": 2.6,
+            "next_stage_id": "stage_018",
+            "elite_schedule": {
+                "first_spawn_time": 1,
+                "respawn_check_interval": 9999,
+                "max_alive": 1,
+                "elite_hp_override": 12000,
+                "elite_pool": [
+                    {
+                        "type": "elite_warden",
+                        "weight": 1
+                    },
+                    {
+                        "type": "elite_rift_charger",
+                        "weight": 1
+                    },
+                    {
+                        "type": "elite_clockwork_seer",
+                        "weight": 2
+                    }
+                ]
+            }
+        },
+        "stage_018": {
+            "stage_id": "stage_018",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 3,
+                "spawn_interval_end": 2,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 19,
+                "spawn_batch_end": 23
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.3,
+                "fast_melee_weight": 0.16,
+                "charger_weight": 0.23,
+                "ranged_weight": 0.66,
+                "barrage_weight": 0.28,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.1,
+                "mine_seeder_weight": 0.08
+            },
+            "enemy_hp_multiplier": 5.8,
+            "enemy_move_speed_multiplier": 1.33,
+            "enemy_damage_multiplier": 2.7,
+            "next_stage_id": "stage_019"
+        },
+        "stage_019": {
+            "stage_id": "stage_019",
+            "is_boss_stage": false,
+            "background_key": "combat",
+            "spawn_profile": {
+                "target_duration": 60,
+                "spawn_interval_start": 2.8,
+                "spawn_interval_end": 1.8,
+                "max_enemy_count": 120,
+                "spawn_batch_start": 20,
+                "spawn_batch_end": 25
+            },
+            "waves": [
+                {
+                    "duration": 60,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.28,
+                "fast_melee_weight": 0.15,
+                "charger_weight": 0.23,
+                "ranged_weight": 0.7,
+                "barrage_weight": 0.3,
+                "splitter_weight": 0.12,
+                "sniper_weight": 0.1,
+                "mine_seeder_weight": 0.08
+            },
+            "enemy_hp_multiplier": 6.5,
+            "enemy_move_speed_multiplier": 1.34,
+            "enemy_damage_multiplier": 2.8,
+            "next_stage_id": "stage_020"
+        },
+        "stage_020": {
+            "stage_id": "stage_020",
+            "is_boss_stage": true,
+            "background_key": "boss",
+            "arena_half_extents": {
+                "x": 640,
+                "y": 360
+            },
+            "spawn_profile": {
+                "target_duration": 90,
+                "spawn_interval_start": 4.6,
+                "spawn_interval_end": 3.4,
+                "max_enemy_count": 180,
+                "spawn_batch_start": 10,
+                "spawn_batch_end": 14
+            },
+            "waves": [
+                {
+                    "duration": 90,
+                    "shop_enabled": false
+                }
+            ],
+            "enemy_mix": {
+                "melee_weight": 0.7,
+                "fast_melee_weight": 0.15,
+                "charger_weight": 0.11,
+                "ranged_weight": 0.24,
+                "barrage_weight": 0.08,
+                "splitter_weight": 0.08,
+                "sniper_weight": 0.03,
+                "mine_seeder_weight": 0.02
+            },
+            "boss": {
+                "hp": 22000,
+                "damage_multiplier": 1,
+                "contact_damage": 2,
+                "p1_beam_cd": 2,
+                "p1_beam_damage": 4,
+                "p1_gaze_cd": 5.5,
+                "p1_gaze_warning": 0.9,
+                "p1_gaze_radius": 58,
+                "p1_gaze_damage": 2,
+                "p1_gaze_burst_count": 6,
+                "p1_summon_interval": 12,
+                "p1_summon_count": 3,
+                "p2_sweep_cd": 2.5,
+                "p2_sweep_damage": 4,
+                "p2_scan_cd": 6.5,
+                "p2_scan_warning": 1.1,
+                "p2_scan_length": 920,
+                "p2_scan_width": 64,
+                "p2_scan_damage": 2,
+                "p2_scan_projectile_count": 5,
+                "p2_tracking_interval": 5,
+                "p2_tracking_damage": 4,
+                "p2_tracking_count": 4,
+                "p2_summon_interval": 24,
+                "p2_summon_count": 4,
+                "p3_death_laser_interval": 7,
+                "p3_laser_damage": 5,
+                "p3_storm_interval": 5.8,
+                "p3_storm_damage": 3,
+                "p3_collapse_cd": 8,
+                "p3_collapse_warning": 1,
+                "p3_collapse_radius": 62,
+                "p3_collapse_damage": 2,
+                "p3_collapse_stagger": 0.25,
+                "p3_despair_interval": 9.5,
+                "p3_despair_damage": 3,
+                "p3_despair_hp_ratio": 0.25,
+                "phase_ring_count": 12,
+                "phase_ring_damage": 1,
+                "phase_ring_speed": 230
+            },
+            "enemy_hp_multiplier": 7,
+            "enemy_move_speed_multiplier": 1.36,
+            "enemy_damage_multiplier": 3
+        }
+    }
+}
